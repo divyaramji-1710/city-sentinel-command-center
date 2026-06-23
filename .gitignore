@@ -31,3 +31,7 @@ Thumbs.db
 
 # Generated Assets
 parking_impact_map.html
+
+# Video files
+*.mp4
+
